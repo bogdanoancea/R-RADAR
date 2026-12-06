@@ -25,31 +25,25 @@ with a \usage section already documents \value, and the remaining `par()`,
 
 ## Test environments
 
-* local: macOS 26.6.2 (aarch64-apple-darwin23), R 4.6.1
-* win-builder: Windows Server 2022 x64, R Under development (unstable)
-  (2026-11-12 r90881 ucrt)
-* GitHub Actions: ubuntu-latest, macos-latest, windows-latest, R release
+* local: macOS Tahoe 26.6.2 (aarch64-apple-darwin23), R 4.6.1 (2026-06-24),
+  checked with --as-cran
 
 ## R CMD check results
 
-0 errors | 0 warnings | 1 note
-
-* This is a new release.
+0 errors | 0 warnings | 0 notes
 
 ## Notes
 
-The NOTE is "New submission", which is expected for a first submission.
+CRAN's incoming checks will raise the "New submission" NOTE. That is expected:
+radar.raman is not yet on CRAN.
 
-On win-builder the same NOTE also lists possibly misspelled words in
-DESCRIPTION:
-
-    Raman (3:8, 12:25, 13:5)
-    convolutional (13:68)
-    pretrained (13:35)
-
-All three are spelled correctly. "Raman" is the surname of C. V. Raman, after
-whom Raman spectroscopy and the Raman effect are named. "Convolutional" and
-"pretrained" are standard terms in the neural network literature.
+On the previous submission the win-builder spell check listed three words in
+DESCRIPTION as possibly misspelled: "Raman", "convolutional" and "pretrained".
+All three are correct. "Raman" is the surname of C. V. Raman, after whom Raman
+spectroscopy and the Raman effect are named; "convolutional" and "pretrained"
+are standard terms in the neural network literature. The Description field now
+also carries the surname "Sjöberg", the first author of the cited paper,
+which the spell check may list for the same reason.
 
 ## Other comments
 
