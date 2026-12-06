@@ -26,24 +26,34 @@ with a \usage section already documents \value, and the remaining `par()`,
 ## Test environments
 
 * local: macOS Tahoe 26.6.2 (aarch64-apple-darwin23), R 4.6.1 (2026-06-24),
-  checked with --as-cran
+  checked with --as-cran: 0 errors | 0 warnings | 0 notes
+* win-builder: Windows Server 2022 x64 (build 20348), R Under development
+  (unstable) (2026-11-17 r90926 ucrt): 0 errors | 0 warnings | 1 note
 
 ## R CMD check results
 
-0 errors | 0 warnings | 0 notes
+0 errors | 0 warnings | 1 note
 
 ## Notes
 
-CRAN's incoming checks will raise the "New submission" NOTE. That is expected:
-radar.raman is not yet on CRAN.
+The note is the CRAN incoming feasibility note on win-builder. It reports:
 
-On the previous submission the win-builder spell check listed three words in
-DESCRIPTION as possibly misspelled: "Raman", "convolutional" and "pretrained".
-All three are correct. "Raman" is the surname of C. V. Raman, after whom Raman
-spectroscopy and the Raman effect are named; "convolutional" and "pretrained"
-are standard terms in the neural network literature. The Description field now
-also carries the surname "Sjöberg", the first author of the cited paper,
-which the spell check may list for the same reason.
+    New submission
+
+    Possibly misspelled words in DESCRIPTION:
+      Raman (3:8, 12:25, 13:5)
+      al (18:74)
+      convolutional (13:68)
+      et (18:71)
+      pretrained (13:35)
+
+"New submission" is expected: radar.raman is not yet on CRAN.
+
+None of the words is misspelled. "Raman" is the surname of C. V. Raman, after
+whom Raman spectroscopy and the Raman effect are named. "Convolutional" and
+"pretrained" are standard terms in the neural network literature. "Et" and
+"al" are the abbreviated Latin "et al." in the method reference that this
+resubmission adds to the Description field.
 
 ## Other comments
 
