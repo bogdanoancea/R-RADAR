@@ -2,6 +2,11 @@
 # Copyright (c) 2025 Joel Sjoberg; Copyright (c) 2026 Bogdan Oancea
 
 #' Names and order of RADAR components
+#'
+#' @return A character vector of length four holding the RADAR component names
+#'   in their canonical order: `"baseline"`, `"cosmic_rays"`, `"noise"` and
+#'   `"peaks"`. Decomposition results store and index their components in this
+#'   order.
 #' @export
 COMPONENTS <- c("baseline", "cosmic_rays", "noise", "peaks")
 

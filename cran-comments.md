@@ -1,3 +1,28 @@
+## Resubmission
+
+This is a resubmission. In response to the CRAN review:
+
+* Added a reference describing the methods to the Description field of
+  DESCRIPTION, in the requested form: Sjöberg et al. (2025)
+  <doi:10.1002/adom.202500736>.
+
+* Added \value to the two .Rd files that lacked it, documenting the class of
+  the object and what it means:
+    * `COMPONENTS.Rd`: a character vector of length four, the component names
+      in their canonical order.
+    * `ORIGINAL_LR_VALUES.Rd`: a numeric vector of length 12, the
+      learning-rate levels of the original training schedule.
+
+* `vignettes/architectures.Rmd` now saves the user's graphical parameters
+  before changing them and restores them afterwards, so the code in
+  `inst/doc/architectures.R` no longer leaves `par()` modified. The `canvas()`
+  helper returns the previous settings and each diagram chunk restores them
+  when it finishes.
+
+I checked the rest of the package for the same two issues: every other .Rd
+with a \usage section already documents \value, and the remaining `par()`,
+`options()` and `setwd()` calls in `R/` were already guarded with `on.exit()`.
+
 ## Test environments
 
 * local: macOS 26.6.2 (aarch64-apple-darwin23), R 4.6.1

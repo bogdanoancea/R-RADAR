@@ -1,7 +1,7 @@
 Package: radar.raman
 Type: Package
 Title: Raman Spectral Analysis Using Deep Learning for Artifact Removal
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Bogdan", "Oancea", email = "bogdan.oancea@gmail.com",
            role = c("aut", "cre")),
@@ -13,8 +13,10 @@ Description: Decomposes Raman spectra into baseline, cosmic rays, noise and
     Raman peaks using the bundled pretrained standard and ensemble convolutional
     networks. Implements neural network inference, automatic differentiation,
     training, synthetic data generation, evaluation and spectral file conversion
-    entirely in R. Includes
-    readers and writers for common spectroscopy and scientific data formats.
+    entirely in R. Includes readers and writers for common spectroscopy and
+    scientific data formats. The network architectures, the training schedule
+    and the synthetic data generator implement the method of Sjöberg et al.
+    (2025) <doi:10.1002/adom.202500736>.
 License: BSD_3_clause + file LICENSE
 URL: https://github.com/bogdanoancea/R-RADAR, https://doi.org/10.5281/zenodo.24185814
 BugReports: https://github.com/bogdanoancea/R-RADAR/issues

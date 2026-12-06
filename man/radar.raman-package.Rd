@@ -14,6 +14,7 @@ synthetic spectra and evaluation are implemented in R.
 Useful links:
 \itemize{
   \item \url{https://github.com/bogdanoancea/R-RADAR}
+  \item \doi{10.5281/zenodo.24185814}
   \item Report bugs at \url{https://github.com/bogdanoancea/R-RADAR/issues}
 }
 
@@ -25,6 +26,8 @@ Authors:
 \itemize{
   \item Bogdan Oancea \email{bogdan.oancea@gmail.com}
   \item Joel Sjöberg \email{joelsjoberg3@gmail.com} (Original algorithms, neural networks and pretrained weights)
+  \item Ion Petre \email{ion.petre@gmail.com}
+  \item Nicoleta Siminea \email{nicoleta.siminea@incdsb.ro}
 }
 
 }

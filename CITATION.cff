@@ -9,9 +9,9 @@ abstract: >-
   synthetic data generation, evaluation and spectral file conversion are
   implemented entirely in R, with readers and writers for the common
   spectroscopy formats. A port of the Python radar-raman package.
-version: 0.1.0
+version: 0.1.1
 doi: "10.5281/zenodo.24185814"
-date-released: 2026-11-13
+date-released: 2026-12-06
 license: BSD-3-Clause
 repository-code: "https://github.com/bogdanoancea/R-RADAR"
 identifiers:

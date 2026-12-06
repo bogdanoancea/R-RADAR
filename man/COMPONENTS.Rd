@@ -6,6 +6,12 @@
 \usage{
 COMPONENTS
 }
+\value{
+A character vector of length four holding the RADAR component names
+in their canonical order: \code{"baseline"}, \code{"cosmic_rays"}, \code{"noise"} and
+\code{"peaks"}. Decomposition results store and index their components in this
+order.
+}
 \description{
 Names and order of RADAR components
 }

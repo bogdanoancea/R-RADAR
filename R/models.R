@@ -422,7 +422,7 @@ save_model <- function(model, path, overwrite = TRUE) {
     stop("Native R models use RDS serialization; choose a .rds path.", call. = FALSE)
   if (file.exists(path) && !overwrite) stop("The destination exists and overwrite is FALSE.", call. = FALSE)
   dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
-  model$saved_with <- list(radar.raman = "0.1.0", R = as.character(getRversion()), platform = R.version$platform)
+  model$saved_with <- list(radar.raman = "0.1.1", R = as.character(getRversion()), platform = R.version$platform)
   model$date_saved <- format(Sys.time(), tz = "UTC", usetz = TRUE)
   saveRDS(model, path, compress = "xz"); invisible(path)
 }

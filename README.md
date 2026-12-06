@@ -34,7 +34,7 @@ R CMD INSTALL .
 Or install a source archive from R:
 
 ```r
-install.packages("radar.raman_0.1.0.tar.gz", repos = NULL, type = "source")
+install.packages("radar.raman_0.1.1.tar.gz", repos = NULL, type = "source")
 ```
 
 R 4.1.0 or later is required. No compiler is needed.

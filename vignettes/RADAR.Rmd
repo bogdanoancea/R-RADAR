@@ -32,13 +32,13 @@ packages. Optional packages support particular file formats, as listed below.
 Install a source archive using:
 
 ```{r installation, eval=FALSE}
-install.packages("radar.raman_0.1.0.tar.gz", repos=NULL, type="source")
+install.packages("radar.raman_0.1.1.tar.gz", repos=NULL, type="source")
 library(radar.raman)
 vignette("RADAR", package="radar.raman")
 ```
 
 To build documentation from source, install knitr, rmarkdown and Pandoc.
-Run `R CMD build RADAR`, then `R CMD check --no-manual radar.raman_0.1.0.tar.gz`.
+Run `R CMD build RADAR`, then `R CMD check --no-manual radar.raman_0.1.1.tar.gz`.
 The distributed archive includes a rendered guide.
 
 # Quick start
@@ -1623,6 +1623,13 @@ The scientific method is described by Sjöberg, Siminea, Păun, Lita, Larion and
 Petre (2025), *RADAR: Raman Spectral Analysis Using Deep Learning for Artifact
 Removal*, Advanced Optical Materials, 2500736, DOI: 10.1002/adom.202500736.
 Use `citation("radar.raman")` for the formatted reference.
+
+# Release 0.1.1
+
+A documentation release prepared for CRAN: the Description field now carries
+the method reference, `COMPONENTS` and `ORIGINAL_LR_VALUES` document their
+return values, and the architectures vignette restores the user's graphical
+parameters after drawing.
 
 # Release 0.1.0
 

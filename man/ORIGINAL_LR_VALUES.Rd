@@ -6,6 +6,12 @@
 \usage{
 ORIGINAL_LR_VALUES
 }
+\value{
+A numeric vector of length 12 holding the learning-rate levels of
+the original RADAR training schedule, in descending order from 1.05e-03
+down to 1.5e-06. \code{original_learning_rate_schedule()} steps through these
+levels.
+}
 \description{
 Original RADAR learning-rate levels
 }

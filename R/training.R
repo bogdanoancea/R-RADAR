@@ -3,6 +3,11 @@
 # Copyright (c) 2026 Bogdan Oancea (radar.raman R package)
 
 #' Original RADAR learning-rate levels
+#'
+#' @return A numeric vector of length 12 holding the learning-rate levels of
+#'   the original RADAR training schedule, in descending order from 1.05e-03
+#'   down to 1.5e-06. `original_learning_rate_schedule()` steps through these
+#'   levels.
 #' @export
 ORIGINAL_LR_VALUES <- 1.5 * c(7e-4, 5e-4, 3e-4, 1e-4, 7e-5, 5e-5, 3e-5, 1e-5, 7e-6, 5e-6, 3e-6, 1e-6)
 

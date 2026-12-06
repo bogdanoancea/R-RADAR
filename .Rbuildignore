@@ -13,3 +13,4 @@
 ^Meta$
 ^\.zenodo\.json$
 ^cran-comments\.md$
+^CRAN-SUBMISSION$
