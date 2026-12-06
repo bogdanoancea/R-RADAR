@@ -92,14 +92,13 @@ box <- function(x, y, label, w=.26, h=.13, fill="#EAF2F8") {
 }
 edge <- function(x1,y1,x2,y2) arrows(x1,y1,x2,y2,length=.07,col="#36546B")
 canvas <- function() {
-  oldpar <- par(mar=c(0,0,0,0))
   plot.new(); plot.window(xlim=c(0,1), ylim=c(0,1), xaxs="i", yaxs="i")
-  invisible(oldpar)
 }
 ```
 
 ```{r standard-diagram, echo=FALSE, fig.cap="Standard model: three learned components and residual noise."}
-oldpar <- canvas()
+oldpar <- par(mar=c(0,0,0,0))
+canvas()
 box(.5,.91,"Input spectrum X")
 box(.5,.69,"Encoder + context block\n+ decoder",w=.42,h=.16)
 edge(.5,.845,.5,.77)
@@ -132,7 +131,8 @@ spectrum `X - baseline - cosmic_rays` to estimate peaks and noise. In addition,
 stage 1 passes a feature tensor to stage 2 through a residual connection.
 
 ```{r ensemble-diagram, echo=FALSE, fig.height=6, fig.cap="Ensemble model: sequential decomposition with a feature residual connection."}
-oldpar <- canvas()
+oldpar <- par(mar=c(0,0,0,0))
+canvas()
 box(.35,.94,"Input spectrum X",w=.35,h=.08)
 box(.35,.81,"Stage 1: encoder + context\n+ decoder",w=.46,h=.12)
 edge(.35,.90,.35,.87)

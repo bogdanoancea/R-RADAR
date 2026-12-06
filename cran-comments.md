@@ -15,9 +15,9 @@ This is a resubmission. In response to the CRAN review:
 
 * `vignettes/architectures.Rmd` now saves the user's graphical parameters
   before changing them and restores them afterwards, so the code in
-  `inst/doc/architectures.R` no longer leaves `par()` modified. The `canvas()`
-  helper returns the previous settings and each diagram chunk restores them
-  when it finishes.
+  `inst/doc/architectures.R` no longer leaves `par()` modified. Each diagram
+  chunk sets `par()` itself and restores the previous settings as its last
+  statement.
 
 I checked the rest of the package for the same two issues: every other .Rd
 with a \usage section already documents \value, and the remaining `par()`,
